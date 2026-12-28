@@ -1,0 +1,59 @@
+name: Device test report
+description: Tell others how a port runs on your handheld
+title: "Device report: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Never attach or link game files.** Check your log for anything personal before you post it.
+  - type: input
+    id: device
+    attributes:
+      label: Handheld
+      placeholder: Anbernic RG34XXSP, 2 GB
+    validations:
+      required: true
+  - type: input
+    id: firmware
+    attributes:
+      label: Firmware and version
+      placeholder: Stock OS MOD 3.9.8, muOS, Knulli, ROCKNIX...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Port version
+      placeholder: v1.0.0
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: How does it run?
+      options:
+        - Works well
+        - Works, with problems
+        - Starts, but isn't playable
+        - Doesn't start
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Speed, controls, sound, picture, and how long you played.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: If something went wrong, drag in log.txt from the port's folder.
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Before you send
+      options:
+        - label: I use my own copy of the game, and I haven't attached any game files.
+          required: true

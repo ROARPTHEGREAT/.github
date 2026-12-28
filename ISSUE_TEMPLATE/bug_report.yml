@@ -1,0 +1,48 @@
+name: Bug report
+description: The port doesn't start, crashes or misbehaves
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Never attach or link game files.** Check your log for anything personal before you post it.
+  - type: input
+    id: device
+    attributes:
+      label: Handheld
+      placeholder: Anbernic RG34XXSP, 2 GB
+    validations:
+      required: true
+  - type: input
+    id: firmware
+    attributes:
+      label: Firmware and version
+      placeholder: Stock OS MOD 3.9.8, muOS, Knulli, ROCKNIX...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Port version
+      placeholder: v1.0.0
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happens?
+      description: Say what you did, what you expected and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: Drag in log.txt from the port's folder. If the first-launch setup failed, add patchlog.txt too.
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Before you send
+      options:
+        - label: I use my own copy of the game, and I haven't attached any game files.
+          required: true
